@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 96" role="img" aria-label="Geeta Jayanti Book Distribution">
+  <rect width="440" height="96" fill="#FDF3E1"/>
+  <g transform="translate(8 12)">
+    <path d="M36 4c5.1 6.9 5.2 12.9 0 18.7C30.9 16.9 30.8 10.9 36 4z" fill="#E69A35"/>
+    <path d="M22 12c8.7 2.4 13.2 7.8 11.5 15.7-8.2-2.1-12.6-7.6-11.5-15.7z" fill="#C49A45"/>
+    <path d="M50 12c-8.7 2.4-13.2 7.8-11.5 15.7 8.2-2.1 12.6-7.6 11.5-15.7z" fill="#C49A45"/>
+    <path d="M12 32c9.2-1.5 15.1 1.9 17.7 9.5-9.1 1.4-15-1.9-17.7-9.5z" fill="#A85B3E"/>
+    <path d="M60 32c-9.2-1.5-15.1 1.9-17.7 9.5 9.1 1.4 15-1.9 17.7-9.5z" fill="#A85B3E"/>
+    <path d="M36 24c7.5 5.4 9.6 12.4 0 22.4-9.6-10-7.5-17 0-22.4z" fill="#782B35"/>
+    <path d="M14 50c9.8-2.7 22.5-2.7 44 0" fill="none" stroke="#E69A35" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <text x="82" y="44" fill="#782B35" font-family="Times New Roman, serif" font-size="30" font-weight="bold" letter-spacing="1.5">GEETA JAYANTI</text>
+  <text x="84" y="68" fill="#A85B3E" font-family="Times New Roman, serif" font-size="15" letter-spacing="5">BOOK DISTRIBUTION</text>
+</svg>

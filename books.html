@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFF8E9">
+  <meta name="description" content="Browse the Geeta Jayanti Book Distribution catalogue and add spiritual books to your order.">
+  <title>Book Catalogue | Geeta Jayanti Book Distribution</title>
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/books.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Geeta Jayanti Book Distribution home">
+        <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="Lotus symbol">
+          <path d="M24 5c4.6 6.2 4.7 11.6 0 16.8C19.4 16.6 19.3 11.2 24 5z" fill="#E69A35"/>
+          <path d="M14.2 9.5c7.8 2.2 11.8 7 10.3 14.1-7.3-1.9-11.3-6.8-10.3-14.1z" fill="#C49A45"/>
+          <path d="M33.8 9.5c-7.8 2.2-11.8 7-10.3 14.1 7.3-1.9 11.3-6.8 10.3-14.1z" fill="#C49A45"/>
+          <path d="M8.5 24.3c8.2-1.3 13.5 1.7 15.8 8.5-8.1 1.2-13.4-1.9-15.8-8.5z" fill="#A85B3E"/>
+          <path d="M39.5 24.3c-8.2-1.3-13.5 1.7-15.8 8.5 8.1 1.2 13.4-1.9 15.8-8.5z" fill="#A85B3E"/>
+          <path d="M24 19c6.7 4.8 8.6 11.1 0 20-8.6-8.9-6.7-15.2 0-20z" fill="#782B35"/>
+          <path d="M9 39.5c8.8-2.4 20.2-2.4 30 0" fill="none" stroke="#E69A35" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-main">GEETA JAYANTI</span>
+          <span class="brand-sub">BOOK DISTRIBUTION</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-wrap" aria-label="Open navigation menu">☰</button>
+
+      <div class="nav-wrap" id="nav-wrap">
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html#top" data-nav-section="top">Home</a>
+          <a href="books.html#catalogue" data-nav-section="catalogue" aria-current="page">Book Catalogue</a>
+          <a href="index.html#about" data-nav-section="about">About</a>
+        </nav>
+      </div>
+      <a class="cart-link" href="books.html#cart" aria-label="View shopping cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 7H6"></path>
+          <circle cx="10" cy="20" r="1.3"></circle>
+          <circle cx="18" cy="20" r="1.3"></circle>
+        </svg>
+        <span>Cart</span>
+        <span class="cart-count" data-cart-count aria-label="0 books in cart">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section" id="catalogue" aria-labelledby="catalogue-title">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Our Collection</span>
+          <h2 id="catalogue-title">Book Catalogue</h2>
+          <p>Choose from a range of spiritual books. Select a quantity and add your favourites to the cart.</p>
+          <div class="ornament-rule" aria-hidden="true"></div>
+        </div>
+
+        <div class="catalogue-toolbar">
+          <div class="search-field">
+            <label for="book-search">Search by book name</label>
+            <input type="text" id="book-search" placeholder="For example: Bhagavad Gita, Krsna, Yoga" autocomplete="off">
+          </div>
+          <span class="catalogue-count" id="catalogue-count" aria-live="polite">21 of 21 books shown</span>
+        </div>
+
+        <noscript>
+          <p class="empty-state">Please enable JavaScript to browse the catalogue and place an order.</p>
+        </noscript>
+        <div class="book-grid" id="book-grid"></div>
+      </div>
+    </section>
+
+    <section class="section-tight" id="cart" aria-labelledby="cart-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="cart-title">Your Shopping Cart</h2>
+          <p>Review your books, adjust quantities and continue when you are ready.</p>
+        </div>
+        <div class="cart-panel" id="cart-items" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>GEETA JAYANTI BOOK DISTRIBUTION</strong>
+          <p>Sharing timeless wisdom, one book at a time.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html#top">Home</a>
+          <a href="books.html#catalogue">Catalogue</a>
+          <a href="index.html#about">About</a>
+          <a href="https://wa.me/917848938270" target="_blank" rel="noopener noreferrer">WhatsApp Contact</a>
+        </nav>
+      </div>
+      <p class="footer-bottom">© <span id="footer-year">2026</span> Geeta Jayanti Book Distribution. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="site-toast" id="site-toast" role="status" aria-live="polite"></div>
+</body>
+</html>
