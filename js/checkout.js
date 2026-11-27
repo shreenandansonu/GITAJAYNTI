@@ -129,18 +129,19 @@
     var i;
     var item;
 
-    lines.push("━━━━━━━━━━━━━━━━━━━━");
     lines.push("GEETA JAYANTI BOOK DISTRIBUTION");
-    lines.push("NEW BOOK ORDER");
+    lines.push("-----NEW BOOK ORDER-----");
     lines.push("━━━━━━━━━━━━━━━━━━━━");
     lines.push("");
     lines.push("CUSTOMER DETAILS");
+    lines.push("━━━━━━━━━━━━━━━━━━━━");
     lines.push("");
     lines.push("Name: " + italic(valueOf("full-name")));
     lines.push("Mobile: " + italic(normaliseMobile(valueOf("mobile"))));
     lines.push("Email: " + italic(valueOf("email")));
     lines.push("");
     lines.push("DELIVERY ADDRESS");
+    lines.push("━━━━━━━━━━━━━━━━━━━━");
     lines.push("");
     lines.push("House / Flat: " + italic(valueOf("house")));
     lines.push("Street / Locality: " + italic(valueOf("street")));
@@ -149,6 +150,7 @@
     lines.push("PIN Code: " + italic(valueOf("pin")));
     lines.push("");
     lines.push("BOOKS ORDERED");
+    lines.push("━━━━━━━━━━━━━━━━━━━━");
     lines.push("");
 
     for (i = 0; i < details.items.length; i += 1) {
@@ -185,7 +187,7 @@
   }
 
   function openWhatsApp(message) {
-    var number = String(config.whatsappNumber || "917848938270").replace(/[^0-9]/g, "");
+    var number = String(config.whatsappNumber || "918762727831").replace(/[^0-9]/g, "");
     var url = "https://wa.me/" + number + "?text=" + encodeURIComponent(message);
     var link = document.createElement("a");
     link.href = url;
