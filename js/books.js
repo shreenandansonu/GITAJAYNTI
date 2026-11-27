@@ -199,5 +199,5 @@
   window.GJBD.deliveryCharge = null;
 
   /* WhatsApp number in international format, without + or spaces. */
-  window.GJBD.whatsappNumber = "917848938270";
+  window.GJBD.whatsappNumber = "918762727831";
 })();
